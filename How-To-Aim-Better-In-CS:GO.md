@@ -1,0 +1,15 @@
+When you are a beginner on CS, it is quite difficult to increase your skill quickly. We are dealing with players who are often much more experienced, some of whom have been around for more than 10 years, and most of the time the average beginner will get busted without understanding why.
+
+One of the most important points concerning the rise in level is the love (the fact of aiming well). On Counter-Strike, to maximize your chances of winning short or long-distance duels, it is essential to know where to shoot and how not to miss your targets says [FragRR](https://fragrr.com/).
+
+The headshot will be your primary objective in learning the game. Some may be tempted to think that playing against stronger enemies is enough to increase your love, but there are different ways to progress quickly.
+
+**With bots:** When you arrive in the menu, choose "OFF-LINE WITH BOTS", in "PLAY". At first, choose a safe level of bots. There, you can train on moving targets that will not attack you. The more comfortable you feel, the more you can raise the level of the bots. The last level, Bot Expert, will not seem insurmountable after hours of training. The most interesting game mode is the death match.
+
+**WorkShop:** slightly more complicated, consists in going to the Steam Workshop, then to the Counter-Strike objects: Global Offensive, and to find through the search the map "training_aim_csgo_fixed". Complete and recognized by thousands of players (beginners or not), this map offers you several levels of difficulty, distance from the target, size of the target, etc. You will be able to freely choose which weapon you want to use, and spend hours making the best possible score. There are also other maps that were specially created to train against bots such as Arena, Aim Train Bot, Inferno (Banana only), Nuke (Ramps only).
+
+![](https://se7en.ws/wp-content/uploads/2018/12/csgo-screenshot-01.jpg)
+
+**DeathMatch:** The deathmatch (match to death) is the most important to progress quickly on cs:go. You can find it by going to play -> find a game -> Match to death This game mod allows you to reappear immediately after your death. Remember that the most important thing is to aim for the head. There are also servers called Only HS or the principle remains the same however to kill an enemy you will have to make a HeadShoot to kill him.
+
+**Matchmaking:** Matchmaking is found by going into: play -> find a game -> competitive. This mode allows you to play competitively, i.e. according to the same rules as the official matches of professional players. After 10 games you will have a badge (rank) that will allow you to define your level and thus to be able to play with and against players of your level. For this mod it is advisable to wait until you have the minimum experience required in order not to be lost.
